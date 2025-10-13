@@ -1,0 +1,12 @@
+spring:
+  security:
+    oauth2:
+      client:
+        registration:
+          github:
+            client-id: ${Ov23limVvYFNpHx5eKNj}
+            client-secret: ${1e82560107447f4107ebd5b10e260f73e3d5423e}
+            scope:
+              - user:email
+              - read:user
+            redirect-uri: "{baseUrl}/login/oauth2/code/{registrationId}"
