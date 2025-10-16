@@ -1,9 +1,7 @@
 package com.example.Backend.service;
 
 import com.example.Backend.dto.AuthRequest;
-import com.example.Backend.dto.AuthResponse;
 import com.example.Backend.dto.RegisterRequest;
-import com.example.Backend.dto.UserDto;
 import com.example.Backend.entity.User;
 import com.example.Backend.repository.UserRepository;
 import com.example.Backend.security.JwtService;

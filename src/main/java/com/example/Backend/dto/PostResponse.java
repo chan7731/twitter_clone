@@ -16,7 +16,6 @@ public class PostResponse {
     private Long id;
     private String content;
     private String imageUrl;
-    private UserDto user;
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
     private Long likeCount;
@@ -28,8 +27,6 @@ public class PostResponse {
         return PostResponse.builder()
                 .id(post.getId())
                 .content(post.getContent())
-                .imageUrl(post.getImageUrl())
-                .user(UserDto.fromEntity(post.getUser()))
                 .createdAt(post.getCreatedAt())
                 .updatedAt(post.getUpdatedAt())
                 .build();

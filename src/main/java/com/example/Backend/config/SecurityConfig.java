@@ -1,6 +1,7 @@
 package com.example.Backend.config;
 
 import com.example.Backend.security.JwtAuthenticationFilter;
+import com.example.Backend.security.OAuth2SuccessHandler;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

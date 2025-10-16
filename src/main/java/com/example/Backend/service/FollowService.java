@@ -3,6 +3,7 @@ package com.example.Backend.service;
 import com.example.Backend.dto.UserResponse;
 import com.example.Backend.entity.Follow;
 import com.example.Backend.entity.User;
+import com.example.Backend.exception.ResourceNotFoundException;
 import com.example.Backend.repository.FollowRepository;
 import com.example.Backend.repository.UserRepository;
 import jakarta.transaction.Transactional;

@@ -1,7 +1,5 @@
 package com.example.Backend.controller;
 
-import com.example.Backend.dto.CommentRequest;
-import com.example.Backend.dto.CommentResponse;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;

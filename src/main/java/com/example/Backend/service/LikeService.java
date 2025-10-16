@@ -3,6 +3,7 @@ package com.example.Backend.service;
 import com.example.Backend.entity.Like;
 import com.example.Backend.entity.Post;
 import com.example.Backend.entity.User;
+import com.example.Backend.exception.ResourceNotFoundException;
 import com.example.Backend.repository.LikeRepository;
 import com.example.Backend.repository.PostRepository;
 import com.example.Backend.repository.UserRepository;

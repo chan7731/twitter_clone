@@ -1,7 +1,5 @@
 package com.example.Backend.service;
 
-import com.example.Backend.dto.CommentRequest;
-import com.example.Backend.dto.CommentResponse;
 import com.example.Backend.entity.Comment;
 import com.example.Backend.entity.Post;
 import com.example.Backend.entity.User;

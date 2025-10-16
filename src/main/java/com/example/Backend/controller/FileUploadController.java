@@ -1,6 +1,5 @@
 package com.example.Backend.controller;
 
-import com.example.Backend.service.FileUploadService;
 import com.nimbusds.jose.util.Resource;
 import lombok.RequiredArgsConstructor;
 import lombok.Value;
